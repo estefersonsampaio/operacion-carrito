@@ -1,0 +1,9 @@
+﻿familia,sku,display_name,unit_price,reference_price,reference_format,unit_size,size_format,q1,q3,iqr,limite_inferior,limite_superior,outlier_cesta
+Aceite de girasol convencional,38478,Aceite de girasol Koipe 1l,2.95,2.95,L,1.0,L,1.72,1.99,0.27,1.315,2.395,True
+Agua mineral sin gas,55380,Agua Font Vella 33cl sport,0.59,1.7879,L,0.33,L,0.3984,0.8485,0.45010000000000006,-0.27675000000000016,1.5236500000000002,True
+Banana fresca,1681,Banana,1.25,1.25,kg,0.2,kg,1.55,1.7307692307692308,0.1807692307692308,1.2788461538461537,2.001923076923077,True
+Café molido natural,48073,Café molido Alipende 250g tueste natural,2.5,10.0,kg,0.25,kg,14.4,16.98,2.58,10.530000000000001,20.85,True
+Copos de avena simples,40536,Copos avena integrales sin gluten bio Ecocesta 500g,2.65,5.3,kg,0.5,kg,6.9,6.9,0.0,6.9,6.9,True
+Lavavajillas a mano,80495,Lavavajillas Fairy 450ml maxi poder,3.85,8.5556,L,0.45,L,1.8,4.0854,2.2854,-1.6281,7.5135000000000005,True
+Patata fresca,68080,Patata malla 5kg,3.95,0.79,kg,5.0,kg,1.58,1.95,0.3699999999999999,1.0250000000000004,2.505,True
+Patata fresca,68080,Patata malla 5kg,5.0,1.0,kg,5.0,kg,1.58,1.95,0.3699999999999999,1.0250000000000004,2.505,True

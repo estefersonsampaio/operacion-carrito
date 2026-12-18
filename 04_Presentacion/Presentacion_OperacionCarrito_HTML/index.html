@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Operación Carrito · ¿Dónde sale más barata la compra en Madrid?</title>
+<link rel="stylesheet" href="assets/css/estilo.css">
+</head>
+<body>
+<div id="carga"><div class="carga-carrito">🛒</div><div>Cargando Operación Carrito…</div></div>
+
+<div id="viewport">
+  <div id="stage">
+    <div id="slides"></div>
+    <!-- barra inferior: dónde estamos -->
+    <div id="barra">
+      <div class="barra-izq">Operación Carrito · Datos: OpenCesta (licencia ODbL)</div>
+      <div id="etapas"></div>
+      <div id="num"></div>
+    </div>
+    <div id="progreso"><div></div></div>
+<!-- botones (dentro del escenario, arriba a la derecha) -->
+<div id="botones">
+  <button data-accion="datos" title="Ver los datos (D)"><svg viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18M8 5v14M16 5v14" /></svg>Ver los datos</button>
+  <button data-accion="notebooks" title="Ver los notebooks (N)"><svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></svg>Notebooks</button>
+  <button data-accion="simulador" title="Arma tu cesta (S)"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 10.2a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.8L20 7H6.2" /><circle cx="9" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></svg>Arma tu cesta</button>
+  <button data-accion="crono" class="mini" title="Cronómetro (T)"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg></button>
+  <button data-accion="pantalla" class="mini" title="Pantalla completa (F)"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+</div>
+<div id="crono" class="oculto">15:00</div>
+  </div>
+</div>
+
+<div id="tooltip"></div>
+
+<!-- ventanas -->
+<div id="ov-datos" class="overlay"><div class="ov-caja" id="datos-caja"></div></div>
+<div id="ov-nb" class="overlay"><div class="ov-caja" id="nb-caja"></div></div>
+<div id="ov-sim" class="overlay"><div class="ov-caja" id="sim-caja"></div></div>
+<div id="ov-ayuda" class="overlay"><div class="ov-caja ayuda">
+  <h3>Atajos</h3>
+  <table>
+    <tr><td>→ · Espacio · Av Pág</td><td>Siguiente</td></tr>
+    <tr><td>← · Re Pág</td><td>Anterior</td></tr>
+    <tr><td>F</td><td>Pantalla completa</td></tr>
+    <tr><td>D</td><td>Ver los datos</td></tr>
+    <tr><td>N</td><td>Ver los notebooks</td></tr>
+    <tr><td>S</td><td>Arma tu cesta (simulador)</td></tr>
+    <tr><td>T</td><td>Cronómetro de 15 min (clic para pausar)</td></tr>
+    <tr><td>1 … 9, 0</td><td>Ir a la slide 1 … 10</td></tr>
+    <tr><td>R</td><td>Repetir la animación de la slide</td></tr>
+    <tr><td>H o ?</td><td>Esta ayuda</td></tr>
+    <tr><td>Slide 10</td><td>Cada → gira una respuesta; al girar la 5.ª aparece la conclusión</td></tr>
+    <tr><td>Esc</td><td>Cerrar ventana</td></tr>
+  </table>
+</div></div>
+
+<script src="assets/lib/d3.min.js"></script>
+<script src="assets/data/graficos.js"></script>
+<script src="assets/data/ejemplo.js"></script>
+<script src="assets/data/bitacora.js"></script>
+<script src="assets/data/bruto.js"></script>
+<script src="assets/data/limpio.js"></script>
+<script src="assets/data/integrado.js"></script>
+<script src="assets/data/notebooks.js"></script>
+<script src="assets/js/comun.js"></script>
+<script src="assets/js/slides.js"></script>
+<script src="assets/js/datos.js"></script>
+<script src="assets/js/notebooks.js"></script>
+<script src="assets/js/simulador.js"></script>
+<script src="assets/js/deck.js"></script>
+</body>
+</html>

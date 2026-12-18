@@ -1,0 +1,28 @@
+OPERACIÓN CARRITO · Presentación interactiva (HTML)
+====================================================
+
+CÓMO ABRIRLA
+  1. Copia la carpeta entera (no solo index.html): index.html + carpeta assets.
+  2. Doble clic en index.html. Se abre en el navegador (Chrome, Edge o Firefox).
+  3. Pulsa F para pantalla completa.
+  No necesita internet ni instalar nada.
+
+TECLAS
+  → / Espacio / clic ....... siguiente        ← ........ anterior
+  F ........................ pantalla completa
+  D ........................ ver los datos (bruto, limpio, integrado, antes/después, calidad, bitácora)
+  N ........................ ver los notebooks (código de 02_Notebooks, estilo VS Code)
+  S ........................ arma tu cesta (simulador)
+  T ........................ cronómetro de 15 min (clic en él para pausar)
+  R ........................ repetir la animación de la slide
+  1 … 9, 0 ................. ir a la slide 1 … 10
+  H o ? .................... ayuda          Esc ..... cerrar ventana
+  Slide 10: cada → gira una respuesta; al girar la 5.ª aparece la conclusión.
+
+QUÉ HAY DENTRO
+  assets/data/  Datos reales del proyecto (01_Datos), convertidos a .js para abrir sin servidor:
+                muestra del bruto (600 filas), limpio completo (45.457), integrado completo (45.457 x 32).
+  assets/lib/   d3.js (licencia ISC), incluido para funcionar sin internet.
+  _build/       preparar_datos.py: regenera assets/data a partir de 01_Datos.
+
+Datos: OpenCesta (github.com/ruvelro/opencesta), licencia ODbL, 01/09–30/11/2026.
